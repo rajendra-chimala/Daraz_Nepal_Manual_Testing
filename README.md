@@ -1,2 +1,2 @@
-# Daraz_Nepal_-Manual-Testing-
+# Daraz_Nepal_Manual_Testing
 Daraz Nepal Ecommerce Website testing by manually.
